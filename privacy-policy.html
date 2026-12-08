@@ -198,7 +198,7 @@
     <div class="container">
         <h1 class="title">🔒 Datenschutzerklärung</h1>
         <div class="last-updated">
-            Letzte Aktualisierung: 1. September 2026
+            Letzte Aktualisierung: 8. Dezember 2026
         </div>
 
         <div class="content">
@@ -227,22 +227,28 @@
                 <li><strong>Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse):</strong> für den sicheren
                     Betrieb der App und unserer Systeme, Betrugsprävention, Fehlerbehebung sowie
                     Push-Benachrichtigungen über den Status Ihrer eigenen Bestellung.</li>
+                <li><strong>Art. 6 Abs. 1 lit. b DSGVO (Warteliste):</strong> wenn Sie sich auf die Warteliste
+                    eintragen, verarbeiten wir Konto- und Adressdaten, um Sie über den Start von Newton an Ihrem Ort
+                    zu informieren — das ist die Leistung, die Sie mit der Anmeldung anfordern.</li>
+                <li><strong>Art. 6 Abs. 1 lit. a DSGVO (Einwilligung):</strong> für freiwillige Angaben, die für
+                    die Warteliste nicht nötig sind — Ihre Telefonnummer und Ihre Antwort auf „Was würdest du dir
+                    liefern lassen?“. Sie können diese Einwilligung jederzeit per E-Mail an
+                    info@newton-dynamics.com widerrufen; wir löschen die Angabe dann.</li>
                 <li><strong>Art. 6 Abs. 1 lit. c DSGVO (rechtliche Verpflichtung):</strong> für die Aufbewahrung
                     von Bestell- und Rechnungsdaten nach handels- und steuerrechtlichen Vorgaben (siehe
                     Abschnitt 6, Speicherdauer).</li>
             </ul>
-            <p>Eine gesonderte Einwilligung holen wir nur ein, wo wir tatsächlich keine der obigen
-                Rechtsgrundlagen heranziehen können — aktuell ist das ausschließlich die Kenntnisnahme dieser
-                Datenschutzerklärung und der Nutzungsbedingungen bei der Registrierung.</p>
+            <p>Eine Einwilligung holen wir nur für die oben genannten freiwilligen Angaben ein. Bei der
+                Registrierung bestätigen Sie außerdem, diese Datenschutzerklärung und die Nutzungsbedingungen zur
+                Kenntnis genommen zu haben.</p>
 
             <h2>3. Erhobene Daten</h2>
 
             <h3>3.1 Standortdaten</h3>
-            <p>Unsere App nutzt Ihren Standort, um:</p>
-            <ul>
-                <li>Ihren Lieferpunkt festzulegen</li>
-                <li>die Entfernung zu Restaurants anzuzeigen</li>
-            </ul>
+            <p>Unsere App nutzt den Standort Ihres Geräts nur, wenn Sie es erlauben und auf der Adresskarte
+                „Mein Standort“ wählen — um Ihre Adresse und Ihren Lieferpunkt auf der Karte zu finden. Gespeichert
+                wird nur der Punkt, den Sie als Adresse bzw. Lieferpunkt bestätigen, nicht Ihr laufender
+                Aufenthaltsort.</p>
 
             <h3>3.2 Geräteinformationen</h3>
             <p>Wir sammeln automatisch:</p>
@@ -255,16 +261,25 @@
 
             <h3>3.3 Nutzungsdaten</h3>
             <ul>
-                <li>Bestellhistorie</li>
+                <li>Bestellhistorie (sofern Sie bestellt haben)</li>
                 <li>Präferenzen und Einstellungen (z. B. Hell-/Dunkelmodus)</li>
             </ul>
+
+            <h3>3.5 Warteliste</h3>
+            <p>Solange Newton an Ihrem Ort noch nicht liefert, können Sie sich in der App auf die Warteliste
+                eintragen. Dafür legen Sie ein Konto an und speichern Ihre Adresse. Freiwillig können Sie uns sagen,
+                was Sie sich liefern lassen würden (z. B. Backwaren, Getränke, Apothekenartikel). Wir nutzen diese
+                Angaben, um zu entscheiden, wo wir als Nächstes starten, und um Sie per Push-Benachrichtigung oder
+                E-Mail über den Start an Ihrem Ort zu informieren. Für Auswertungen (z. B. Anmeldungen je Ort)
+                verwenden wir zusammengefasste Zahlen.</p>
 
             <h3>3.4 Account-Informationen</h3>
             <ul>
                 <li>E-Mail-Adresse</li>
                 <li>Name und Lieferadressen</li>
-                <li>Zahlungsinformationen (verschlüsselt)</li>
-                <li>Kontaktdaten</li>
+                <li>Telefonnummer (freiwillig, für Rückfragen)</li>
+                <li>Bei Anmeldung mit Google oder Apple: die von dort übermittelte Kennung, Name und E-Mail-Adresse</li>
+                <li>Zahlungsstatus Ihrer Bestellungen (Kartendaten speichern wir nicht selbst, siehe Abschnitt 5)</li>
             </ul>
 
             <h2>4. Verwendung der Daten</h2>
@@ -289,8 +304,14 @@
                 <li><strong>Google Firebase:</strong> Geräte-Token für Push-Benachrichtigungen und die
                     technische Anmeldung der App — <strong>nicht</strong> für Analytics oder Tracking (siehe
                     Abschnitt 9).</li>
-                <li><strong>Unsere WooCommerce/WordPress-Plattform:</strong> speichert Ihre Konto-, Bestell-
-                    und Zahlungsstatusdaten als unser Warenwirtschaftssystem.</li>
+                <li><strong>Google Maps Platform:</strong> für die Kartenanzeige und die Adresssuche. Google erhält
+                    dabei Ihre IP-Adresse, Ihre Suchbegriffe und den angezeigten Kartenausschnitt, nicht aber Ihre
+                    Konto- oder Bestelldaten.</li>
+                <li><strong>Google bzw. Apple (Anmeldung):</strong> nur wenn Sie sich mit Google oder „Mit Apple
+                    anmelden“ registrieren; der jeweilige Anbieter bestätigt uns Ihre Identität.</li>
+                <li><strong>Unsere WooCommerce/WordPress-Plattform</strong> (betrieben in Microsoft Azure,
+                    Rechenzentrum Deutschland): speichert Ihre Konto-, Bestell-
+                    und Zahlungsstatusdaten sowie Ihren Wartelisten-Eintrag als unser Warenwirtschaftssystem.</li>
                 <li><strong>Azure Flight-Management-API:</strong> erhält ausschließlich eine Sendungs-/Missions-ID
                     zur Koordination der Drohnenzustellung, keine direkten Kontakt- oder Zahlungsdaten.</li>
             </ul>
@@ -307,8 +328,11 @@
                 <li><strong>Bestell- und Zahlungsdaten:</strong> 10 Jahre nach Ablauf des jeweiligen Kalenderjahres,
                     da wir als Buchungsbelege handels- und steuerrechtlich zur Aufbewahrung verpflichtet sind
                     (§ 257 Abs. 1 Nr. 4, Abs. 4 HGB, § 147 AO).</li>
-                <li><strong>Account-Daten:</strong> bis zur Konto-Löschung, soweit keine der obigen
-                    gesetzlichen Aufbewahrungsfristen entgegensteht.</li>
+                <li><strong>Account-Daten und Wartelisten-Eintrag:</strong> bis zur Konto-Löschung, soweit keine der
+                    obigen gesetzlichen Aufbewahrungsfristen entgegensteht. Ihr Konto können Sie jederzeit selbst
+                    löschen, siehe <a href="account-deletion.html">Konto löschen</a>.</li>
+                <li><strong>Freiwillige Angaben</strong> (Telefonnummer, Interessen): bis zum Widerruf oder zur
+                    Konto-Löschung.</li>
             </ul>
 
             <h2>7. Ihre Rechte</h2>
@@ -332,8 +356,8 @@
             <h2>8. Push-Benachrichtigungen</h2>
             <p>Wir senden Benachrichtigungen für:</p>
             <ul>
-                <li>Bestellbestätigungen</li>
-                <li>Lieferstatus-Updates</li>
+                <li>den Start von Newton an Ihrem Ort, wenn Sie auf der Warteliste stehen</li>
+                <li>Bestellbestätigungen und Lieferstatus-Updates</li>
                 <li>Wichtige Account-Informationen</li>
             </ul>
             <p>Sie können Benachrichtigungen jederzeit in den Geräteeinstellungen deaktivieren.</p>
@@ -349,8 +373,10 @@
                 ohne elterliche Zustimmung.</p>
 
             <h2>11. Internationale Datenübertragung</h2>
-            <p>Ihre Daten können in Länder außerhalb der EU übertragen werden, die ein angemessenes Datenschutzniveau
-                gewährleisten oder für die entsprechende Garantien bestehen.</p>
+            <p>Bei Google (Firebase, Maps Platform, Google-Anmeldung), Apple (Apple-Anmeldung) sowie Stripe und
+                PayPal kann eine Übermittlung in die USA nicht ausgeschlossen werden. Diese Anbieter sind nach dem
+                EU-US Data Privacy Framework zertifiziert (Angemessenheitsbeschluss der EU-Kommission, Art. 45 DSGVO);
+                ergänzend gelten die EU-Standardvertragsklauseln (Art. 46 DSGVO).</p>
 
             <h2>12. Änderungen</h2>
             <p>Wir können diese Datenschutzerklärung jederzeit aktualisieren. Wesentliche Änderungen werden in der App
@@ -371,7 +397,7 @@
         </div>
 
         <div class="footer">
-            <p>&copy; 2025 Newton Dynamics GmbH</p>
+            <p>&copy; 2026 Newton Dynamics GmbH</p>
             <p>
                 <a href="index.html">Zurück zur Übersicht</a> |
                 <a href="account-deletion.html">Konto löschen</a>
