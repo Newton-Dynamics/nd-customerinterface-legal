@@ -5,290 +5,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Konto löschen - Newton Delivery</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f8f9fa;
-            color: #202124;
-            line-height: 1.6;
-        }
-
-        .header {
-            background: white;
-            border-bottom: 1px solid #dadce0;
-            padding: 16px 0;
-        }
-
-        .nav {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .nav-left {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-
-        .nav-logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            color: #202124;
-        }
-
-        .nav-logo img {
-            border-radius: 6px;
-        }
-
-        .nav-logo span {
-            font-weight: 500;
-            font-size: 16px;
-        }
-
-        .nav a {
-            color: #FFA000;
-            text-decoration: none;
-            font-size: 14px;
-        }
-
-        .nav a:hover {
-            text-decoration: underline;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-
-        .title {
-            font-size: 32px;
-            font-weight: 300;
-            color: #202124;
-            margin-bottom: 24px;
-            text-align: center;
-        }
-
-        .subtitle {
-            font-size: 16px;
-            color: #5f6368;
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .content {
-            background: white;
-            border: 1px solid #dadce0;
-            border-radius: 8px;
-            padding: 32px;
-            margin-bottom: 24px;
-        }
-
-        .warning-box {
-            background: #fef7e0;
-            border-left: 4px solid #f9ab00;
-            padding: 16px;
-            margin-bottom: 24px;
-            border-radius: 4px;
-        }
-
-        .info-box {
-            background: #fff8e1;
-            border-left: 4px solid #FFA000;
-            padding: 16px;
-            margin-bottom: 24px;
-            border-radius: 4px;
-        }
-
-        .danger-box {
-            background: #fce8e6;
-            border-left: 4px solid #ea4335;
-            padding: 16px;
-            margin-bottom: 24px;
-            border-radius: 4px;
-        }
-
-        h2 {
-            color: #202124;
-            font-size: 20px;
-            font-weight: 500;
-            margin-bottom: 16px;
-        }
-
-        p {
-            margin-bottom: 16px;
-        }
-
-        ul {
-            padding-left: 20px;
-            margin-bottom: 16px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .contact-method {
-            background: #f8f9fa;
-            border: 1px solid #dadce0;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 16px;
-        }
-
-        .contact-method h3 {
-            color: #FFA000;
-            font-size: 16px;
-            font-weight: 500;
-            margin-bottom: 8px;
-        }
-
-        .email-link {
-            color: #FFA000;
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        .email-link:hover {
-            text-decoration: underline;
-        }
-
-        .steps {
-            background: #f8f9fa;
-            border-radius: 8px;
-            padding: 20px;
-            margin: 20px 0;
-        }
-
-        .step {
-            display: flex;
-            align-items: flex-start;
-            margin-bottom: 16px;
-        }
-
-        .step-number {
-            background: #FFA000;
-            color: white;
-            border-radius: 50%;
-            width: 24px;
-            height: 24px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 14px;
-            font-weight: 500;
-            margin-right: 16px;
-            flex-shrink: 0;
-        }
-
-        .step-content {
-            flex: 1;
-        }
-
-        .footer {
-            text-align: center;
-            margin-top: 40px;
-            padding: 20px;
-            color: #5f6368;
-            font-size: 14px;
-        }
-
-        .footer a {
-            color: #FFA000;
-            text-decoration: none;
-        }
-
-        .footer a:hover {
-            text-decoration: underline;
-        }
-
-        @media (max-width: 768px) {
-            .nav {
-                flex-direction: column;
-                gap: 12px;
-                text-align: center;
-            }
-
-            .nav-left {
-                flex-direction: column;
-                gap: 8px;
-            }
-        }
-    </style>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#050705" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" href="assets/newton-logo-dark-128.png">
+    <link rel="stylesheet" href="assets/newton.css">
 </head>
 
 <body>
-    <div class="header">
-        <div class="nav">
-            <div class="nav-left">
-                <a href="index.html" class="nav-logo">
-                    <img src="assets/newton-logo-dark-64.png" alt="Newton Delivery">
-                </a>
-            </div>
-            <a href="index.html">← Zurück zur Übersicht</a>
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a href="index.html" class="brand" aria-label="Newton Delivery – Übersicht">
+                <picture>
+                    <source srcset="assets/newton-logo-light-128.png" media="(prefers-color-scheme: dark)">
+                    <img src="assets/newton-logo-dark-128.png" alt="" width="16" height="28">
+                </picture>
+                <span>Newton Delivery</span>
+            </a>
+            <a href="index.html" class="back-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg><span><span class="hide-narrow">Zurück zur </span>Übersicht</span></a>
         </div>
-    </div>
+    </header>
 
-    <div class="container">
-        <h1 class="title">🗑️ Konto löschen</h1>
-        <div class="subtitle">
-            So löschen Sie Ihr Konto bei Newton Delivery (App der Newton Dynamics GmbH) und die zugehörigen Daten
+    <main id="inhalt" class="page">
+        <div class="page-head">
+            <h1>Konto löschen</h1>
+            <p class="lead">So löschen Sie Ihr Konto bei Newton Delivery (App der Newton Dynamics GmbH) und die zugehörigen Daten</p>
         </div>
 
-        <div class="content">
-            <div class="danger-box">
-                <strong>⚠️ Wichtiger Hinweis:</strong> Die Löschung ist dauerhaft und kann nicht rückgängig
-                gemacht werden. Wenn Sie Newton später wieder nutzen möchten, legen Sie einfach ein neues Konto an.
-            </div>
+        <div class="prose">
+            <aside class="callout callout--danger" role="note">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+                <div class="callout__body">
+                    <p><strong>Wichtiger Hinweis:</strong> Die Löschung ist dauerhaft und kann nicht rückgängig
+                    gemacht werden. Wenn Sie Newton später wieder nutzen möchten, legen Sie einfach ein neues Konto an.</p>
+                </div>
+            </aside>
 
             <h2>Weg 1: Direkt in der App</h2>
-            <div class="steps">
-                <div class="step">
-                    <div class="step-number">1</div>
-                    <div class="step-content">
-                        <strong>Menü öffnen</strong><br>
-                        Tippen Sie in der Newton-Delivery-App oben rechts auf das Menü.
-                    </div>
-                </div>
-                <div class="step">
-                    <div class="step-number">2</div>
-                    <div class="step-content">
-                        <strong>„Konto löschen“ wählen</strong><br>
-                        Tippen Sie auf „Konto löschen“ und bestätigen Sie die Abfrage.
-                    </div>
-                </div>
-                <div class="step">
-                    <div class="step-number">3</div>
-                    <div class="step-content">
-                        <strong>Fertig</strong><br>
-                        Ihr Konto wird sofort gelöscht und Sie werden abgemeldet.
-                    </div>
-                </div>
-            </div>
+            <ol class="steps">
+                <li><span><strong>Menü öffnen</strong><br>
+                        Tippen Sie in der Newton-Delivery-App oben rechts auf das Menü.</span></li>
+                <li><span><strong>„Konto löschen“ wählen</strong><br>
+                        Tippen Sie auf „Konto löschen“ und bestätigen Sie die Abfrage.</span></li>
+                <li><span><strong>Fertig</strong><br>
+                        Ihr Konto wird sofort gelöscht und Sie werden abgemeldet.</span></li>
+            </ol>
 
             <h2>Weg 2: Per E-Mail, ohne App</h2>
             <p>Sie haben die App nicht mehr installiert? Schreiben Sie uns von der E-Mail-Adresse, mit der Sie
                 registriert sind. Wir löschen Ihr Konto innerhalb von 30 Tagen, in der Regel deutlich schneller,
                 und bestätigen Ihnen die Löschung per E-Mail.</p>
 
-            <div class="contact-method">
-                <h3>📧 Konto-Löschung beantragen</h3>
+            <div class="card">
+                <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Konto-Löschung beantragen</h3>
                 <p>
                     <strong>E-Mail:</strong>
-                    <a href="mailto:info@newton-dynamics.com?subject=Konto-Löschung%20beantragen&body=Hallo,%0A%0Aich möchte die Löschung meines Newton-Delivery-Kontos beantragen.%0A%0AMeine registrierte E-Mail-Adresse: [IHRE E-MAIL]%0A%0AVielen Dank"
-                        class="email-link">info@newton-dynamics.com</a>
+                    <a href="mailto:info@newton-dynamics.com?subject=Konto-Löschung%20beantragen&body=Hallo,%0A%0Aich möchte die Löschung meines Newton-Delivery-Kontos beantragen.%0A%0AMeine registrierte E-Mail-Adresse: [IHRE E-MAIL]%0A%0AVielen Dank">info@newton-dynamics.com</a>
                 </p>
                 <p><strong>Betreff:</strong> „Konto-Löschung beantragen“</p>
             </div>
@@ -308,24 +81,32 @@
                 Frist gelöscht. Zahlungsdaten wie Kartennummern speichern wir nicht selbst; sie liegen bei Stripe
                 bzw. PayPal. Näheres in unserer <a href="privacy-policy.html">Datenschutzerklärung</a>.</p>
 
-            <div class="info-box">
-                <strong>ℹ️ Nur einzelne Daten löschen?</strong> Sie können auch nur bestimmte Angaben löschen
-                lassen (z. B. Ihre Telefonnummer oder Ihre Interessen) oder eine Kopie Ihrer Daten anfordern.
-                Schreiben Sie uns dazu an
-                <a href="mailto:info@newton-dynamics.com" class="email-link">info@newton-dynamics.com</a>.
-                Push-Benachrichtigungen schalten Sie jederzeit in den Geräteeinstellungen ab.
-            </div>
+            <aside class="callout" role="note">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                <div class="callout__body">
+                    <p><strong>Nur einzelne Daten löschen?</strong> Sie können auch nur bestimmte Angaben löschen
+                    lassen (z. B. Ihre Telefonnummer oder Ihre Interessen) oder eine Kopie Ihrer Daten anfordern.
+                    Schreiben Sie uns dazu an
+                    <a href="mailto:info@newton-dynamics.com">info@newton-dynamics.com</a>.
+                    Push-Benachrichtigungen schalten Sie jederzeit in den Geräteeinstellungen ab.</p>
+                </div>
+            </aside>
         </div>
 
-        <div class="footer">
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <nav aria-label="Weitere Seiten">
+                <ul>
+                    <li><a href="index.html">Zurück zur Übersicht</a></li>
+                    <li><a href="privacy-policy.html">Datenschutzerklärung</a></li>
+                    <li><a href="mailto:info@newton-dynamics.com">Support</a></li>
+                </ul>
+            </nav>
             <p>&copy; 2026 Newton Dynamics GmbH</p>
-            <p>
-                <a href="index.html">Zurück zur Übersicht</a> |
-                <a href="privacy-policy.html">Datenschutzerklärung</a> |
-                <a href="mailto:info@newton-dynamics.com">Support</a>
-            </p>
         </div>
-    </div>
+    </footer>
 </body>
 
 </html>

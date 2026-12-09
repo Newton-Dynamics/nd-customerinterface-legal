@@ -5,216 +5,51 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Datenschutzerklärung - Newton Delivery</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f8f9fa;
-            color: #202124;
-            line-height: 1.6;
-        }
-
-        .header {
-            background: white;
-            border-bottom: 1px solid #dadce0;
-            padding: 16px 0;
-        }
-
-        .nav {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .nav-left {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-
-        .nav-logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            color: #202124;
-        }
-
-        .nav-logo img {
-            border-radius: 6px;
-        }
-
-        .nav-logo span {
-            font-weight: 500;
-            font-size: 16px;
-        }
-
-        .nav a {
-            color: #FFA000;
-            text-decoration: none;
-            font-size: 14px;
-        }
-
-        .nav a:hover {
-            text-decoration: underline;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-
-        .title {
-            font-size: 32px;
-            font-weight: 300;
-            color: #202124;
-            margin-bottom: 8px;
-            text-align: center;
-        }
-
-        .last-updated {
-            font-size: 14px;
-            color: #5f6368;
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .content {
-            background: white;
-            border: 1px solid #dadce0;
-            border-radius: 8px;
-            padding: 32px;
-            margin-bottom: 24px;
-        }
-
-        h2 {
-            color: #202124;
-            font-size: 24px;
-            font-weight: 500;
-            margin-top: 32px;
-            margin-bottom: 16px;
-        }
-
-        h3 {
-            color: #202124;
-            font-size: 18px;
-            font-weight: 500;
-            margin-top: 24px;
-            margin-bottom: 12px;
-        }
-
-        p {
-            margin-bottom: 16px;
-        }
-
-        ul {
-            padding-left: 20px;
-            margin-bottom: 16px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .info-box {
-            background: #fff8e1;
-            border-left: 4px solid #FFA000;
-            padding: 16px;
-            margin: 24px 0;
-            border-radius: 4px;
-        }
-
-        .contact-info {
-            background: #f8f9fa;
-            border: 1px solid #dadce0;
-            border-radius: 8px;
-            padding: 20px;
-            margin: 24px 0;
-        }
-
-        .email-link {
-            color: #FFA000;
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        .email-link:hover {
-            text-decoration: underline;
-        }
-
-        .footer {
-            text-align: center;
-            margin-top: 40px;
-            padding: 20px;
-            color: #5f6368;
-            font-size: 14px;
-        }
-
-        .footer a {
-            color: #FFA000;
-            text-decoration: none;
-        }
-
-        .footer a:hover {
-            text-decoration: underline;
-        }
-
-        @media (max-width: 768px) {
-            .nav {
-                flex-direction: column;
-                gap: 12px;
-                text-align: center;
-            }
-
-            .nav-left {
-                flex-direction: column;
-                gap: 8px;
-            }
-        }
-    </style>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#050705" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" href="assets/newton-logo-dark-128.png">
+    <link rel="stylesheet" href="assets/newton.css">
 </head>
 
 <body>
-    <div class="header">
-        <div class="nav">
-            <div class="nav-left">
-                <a href="index.html" class="nav-logo">
-                    <img src="assets/newton-logo-dark-64.png" alt="Newton Delivery">
-                </a>
-            </div>
-            <a href="index.html">← Zurück zur Übersicht</a>
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a href="index.html" class="brand" aria-label="Newton Delivery – Übersicht">
+                <picture>
+                    <source srcset="assets/newton-logo-light-128.png" media="(prefers-color-scheme: dark)">
+                    <img src="assets/newton-logo-dark-128.png" alt="" width="16" height="28">
+                </picture>
+                <span>Newton Delivery</span>
+            </a>
+            <a href="index.html" class="back-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg><span><span class="hide-narrow">Zurück zur </span>Übersicht</span></a>
         </div>
-    </div>
+    </header>
 
-    <div class="container">
-        <h1 class="title">🔒 Datenschutzerklärung</h1>
-        <div class="last-updated">
-            Letzte Aktualisierung: 8. Dezember 2026
+    <main id="inhalt" class="page">
+        <div class="page-head">
+            <h1>Datenschutzerklärung</h1>
+            <p class="meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>Letzte Aktualisierung: 8. Dezember 2026</p>
         </div>
 
-        <div class="content">
-            <div class="info-box">
-                <strong>ℹ️ Zusammenfassung:</strong> Wir sammeln nur die Daten, die für unseren Lieferdienst notwendig
-                sind, und behandeln Ihre Privatsphäre mit größter Sorgfalt.
-            </div>
+        <div class="prose">
+            <aside class="callout" role="note">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                <div class="callout__body">
+                    <p><strong>Zusammenfassung:</strong> Wir sammeln nur die Daten, die für unseren Lieferdienst notwendig
+                    sind, und behandeln Ihre Privatsphäre mit größter Sorgfalt.</p>
+                </div>
+            </aside>
 
             <h2>1. Verantwortlicher</h2>
-            <div class="contact-info">
+            <div class="card">
                 <strong>Newton Dynamics GmbH</strong><br>
                 Berliner Allee 65<br>
                 86153 Augsburg<br>
                 Geschäftsführer: Christian Tarragona<br>
-                E-Mail: <a href="mailto:info@newton-dynamics.com" class="email-link">info@newton-dynamics.com</a><br>
-                Weitere Angaben: <a href="impressum.html" class="email-link">Impressum</a>
+                E-Mail: <a href="mailto:info@newton-dynamics.com">info@newton-dynamics.com</a><br>
+                Weitere Angaben: <a href="impressum.html">Impressum</a>
             </div>
 
             <h2>2. Rechtsgrundlagen der Verarbeitung</h2>
@@ -316,10 +151,13 @@
                     zur Koordination der Drohnenzustellung, keine direkten Kontakt- oder Zahlungsdaten.</li>
             </ul>
 
-            <div class="info-box">
-                <strong>🛡️ Wichtig:</strong> Wir verkaufen Ihre Daten niemals an Dritte und geben sie nur zur Erfüllung
-                unserer Dienste weiter.
-            </div>
+            <aside class="callout" role="note">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <div class="callout__body">
+                    <p><strong>Wichtig:</strong> Wir verkaufen Ihre Daten niemals an Dritte und geben sie nur zur Erfüllung
+                    unserer Dienste weiter.</p>
+                </div>
+            </aside>
 
             <h2>6. Speicherdauer</h2>
             <ul>
@@ -347,7 +185,7 @@
             </ul>
             <p>Zusätzlich haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren
                 (Art. 77 DSGVO), insbesondere bei der für uns zuständigen Behörde:</p>
-            <div class="contact-info">
+            <div class="card">
                 Bayerisches Landesamt für Datenschutzaufsicht (BayLDA)<br>
                 Promenade 27<br>
                 91522 Ansbach
@@ -383,27 +221,30 @@
                 angekündigt und erfordern gegebenenfalls Ihre erneute Zustimmung.</p>
 
             <h2>13. Kontakt</h2>
-            <div class="contact-info">
+            <div class="card">
                 <p>Bei Fragen zum Datenschutz kontaktieren Sie uns:</p>
-                <p><strong>E-Mail:</strong> <a href="mailto:info@newton-dynamics.com"
-                        class="email-link">info@newton-dynamics.com</a></p>
-                <p><strong>Support:</strong> <a href="mailto:info@newton-dynamics.com"
-                        class="email-link">info@newton-dynamics.com</a></p>
-                <p><strong>Konto löschen:</strong> <a href="account-deletion.html" class="email-link">Löschungsantrag
+                <p><strong>E-Mail:</strong> <a href="mailto:info@newton-dynamics.com">info@newton-dynamics.com</a></p>
+                <p><strong>Support:</strong> <a href="mailto:info@newton-dynamics.com">info@newton-dynamics.com</a></p>
+                <p><strong>Konto löschen:</strong> <a href="account-deletion.html">Löschungsantrag
                         stellen</a></p>
-                <p><strong>Anbieterkennzeichnung:</strong> <a href="impressum.html" class="email-link">Impressum</a>
+                <p><strong>Anbieterkennzeichnung:</strong> <a href="impressum.html">Impressum</a>
                 </p>
             </div>
         </div>
 
-        <div class="footer">
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <nav aria-label="Weitere Seiten">
+                <ul>
+                    <li><a href="index.html">Zurück zur Übersicht</a></li>
+                    <li><a href="account-deletion.html">Konto löschen</a></li>
+                </ul>
+            </nav>
             <p>&copy; 2026 Newton Dynamics GmbH</p>
-            <p>
-                <a href="index.html">Zurück zur Übersicht</a> |
-                <a href="account-deletion.html">Konto löschen</a>
-            </p>
         </div>
-    </div>
+    </footer>
 </body>
 
 </html>
