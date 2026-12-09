@@ -5,225 +5,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nutzungsbedingungen - Newton Delivery</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f8f9fa;
-            color: #202124;
-            line-height: 1.6;
-        }
-
-        .header {
-            background: white;
-            border-bottom: 1px solid #dadce0;
-            padding: 16px 0;
-        }
-
-        .nav {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .nav-left {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-
-        .nav-logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            color: #202124;
-        }
-
-        .nav-logo img {
-            border-radius: 6px;
-        }
-
-        .nav-logo span {
-            font-weight: 500;
-            font-size: 16px;
-        }
-
-        .nav a {
-            color: #FFA000;
-            text-decoration: none;
-            font-size: 14px;
-        }
-
-        .nav a:hover {
-            text-decoration: underline;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-
-        .title {
-            font-size: 32px;
-            font-weight: 300;
-            color: #202124;
-            margin-bottom: 8px;
-            text-align: center;
-        }
-
-        .last-updated {
-            font-size: 14px;
-            color: #5f6368;
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .content {
-            background: white;
-            border: 1px solid #dadce0;
-            border-radius: 8px;
-            padding: 32px;
-            margin-bottom: 24px;
-        }
-
-        h2 {
-            color: #202124;
-            font-size: 24px;
-            font-weight: 500;
-            margin-top: 32px;
-            margin-bottom: 16px;
-        }
-
-        h3 {
-            color: #202124;
-            font-size: 18px;
-            font-weight: 500;
-            margin-top: 24px;
-            margin-bottom: 12px;
-        }
-
-        p {
-            margin-bottom: 16px;
-        }
-
-        ul {
-            padding-left: 20px;
-            margin-bottom: 16px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .info-box {
-            background: #fff8e1;
-            border-left: 4px solid #FFA000;
-            padding: 16px;
-            margin: 24px 0;
-            border-radius: 4px;
-        }
-
-        .warning-box {
-            background: #fef7e0;
-            border-left: 4px solid #f9ab00;
-            padding: 16px;
-            margin: 24px 0;
-            border-radius: 4px;
-        }
-
-        .contact-info {
-            background: #f8f9fa;
-            border: 1px solid #dadce0;
-            border-radius: 8px;
-            padding: 20px;
-            margin: 24px 0;
-        }
-
-        .email-link {
-            color: #FFA000;
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        .email-link:hover {
-            text-decoration: underline;
-        }
-
-        .footer {
-            text-align: center;
-            margin-top: 40px;
-            padding: 20px;
-            color: #5f6368;
-            font-size: 14px;
-        }
-
-        .footer a {
-            color: #FFA000;
-            text-decoration: none;
-        }
-
-        .footer a:hover {
-            text-decoration: underline;
-        }
-
-        @media (max-width: 768px) {
-            .nav {
-                flex-direction: column;
-                gap: 12px;
-                text-align: center;
-            }
-
-            .nav-left {
-                flex-direction: column;
-                gap: 8px;
-            }
-        }
-    </style>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#050705" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" href="assets/newton-logo-dark-128.png">
+    <link rel="stylesheet" href="assets/newton.css">
 </head>
 
 <body>
-    <div class="header">
-        <div class="nav">
-            <div class="nav-left">
-                <a href="index.html" class="nav-logo">
-                    <img src="assets/newton-logo-dark-64.png" alt="Newton Delivery">
-                </a>
-            </div>
-            <a href="index.html">← Zurück zur Übersicht</a>
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a href="index.html" class="brand" aria-label="Newton Delivery – Übersicht">
+                <picture>
+                    <source srcset="assets/newton-logo-light-128.png" media="(prefers-color-scheme: dark)">
+                    <img src="assets/newton-logo-dark-128.png" alt="" width="16" height="28">
+                </picture>
+                <span>Newton Delivery</span>
+            </a>
+            <a href="index.html" class="back-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg><span><span class="hide-narrow">Zurück zur </span>Übersicht</span></a>
         </div>
-    </div>
+    </header>
 
-    <div class="container">
-        <h1 class="title">📋 Nutzungsbedingungen</h1>
-        <div class="last-updated">
-            Letzte Aktualisierung: 12. Juni 2025
+    <main id="inhalt" class="page">
+        <div class="page-head">
+            <h1>Nutzungsbedingungen</h1>
+            <p class="meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>Letzte Aktualisierung: 12. Juni 2025</p>
         </div>
 
-        <div class="content">
-            <div class="info-box">
-                <strong>ℹ️ Willkommen bei Newton Delivery!</strong> Diese Nutzungsbedingungen regeln die Verwendung
-                unserer App und Dienste. Durch die Nutzung akzeptieren Sie diese Bedingungen.
-            </div>
+        <div class="prose">
+            <aside class="callout" role="note">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                <div class="callout__body">
+                    <p><strong>Willkommen bei Newton Delivery!</strong> Diese Nutzungsbedingungen regeln die Verwendung
+                    unserer App und Dienste. Durch die Nutzung akzeptieren Sie diese Bedingungen.</p>
+                </div>
+            </aside>
 
             <h2>1. Allgemeine Bestimmungen</h2>
 
             <h3>1.1 Anbieter</h3>
-            <div class="contact-info">
+            <div class="card">
                 <strong>Newton Dynamics GmbH</strong><br>
                 Berliner Allee 65<br>
                 86153 Augsburg<br>
-                E-Mail: <a href="mailto:info@newton-dynamics.com" class="email-link">info@newton-dynamics.com</a><br>
-                Support: <a href="mailto:info@newton-dynamics.com" class="email-link">info@newton-dynamics.com</a>
+                E-Mail: <a href="mailto:info@newton-dynamics.com">info@newton-dynamics.com</a><br>
+                Support: <a href="mailto:info@newton-dynamics.com">info@newton-dynamics.com</a>
             </div>
 
             <h3>1.2 Dienst</h3>
@@ -268,17 +95,20 @@
 
             <h2>4. Verbotene Nutzung</h2>
 
-            <div class="warning-box">
-                <strong>⚠️ Folgende Handlungen sind untersagt:</strong>
-                <ul style="margin-top: 8px;">
+            <aside class="callout callout--warning" role="note">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+                <div class="callout__body">
+                    <strong>Folgende Handlungen sind untersagt:</strong>
+                    <ul>
                     <li>Missbrauch der Plattform oder der Dienste</li>
                     <li>Falsche oder irreführende Angaben</li>
                     <li>Belästigung von Lieferpartnern oder Restaurants</li>
                     <li>Bestellungen ohne Zahlungsabsicht</li>
                     <li>Technische Manipulation der App</li>
                     <li>Verletzung von Rechten Dritter</li>
-                </ul>
-            </div>
+                    </ul>
+                </div>
+            </aside>
 
             <h2>5. Haftung und Gewährleistung</h2>
 
@@ -298,7 +128,7 @@
             </ul>
 
             <h2>6. Datenschutz</h2>
-            <p>Ihre Daten werden gemäß unserer <a href="privacy-policy.html" class="email-link">Datenschutzerklärung</a>
+            <p>Ihre Daten werden gemäß unserer <a href="privacy-policy.html">Datenschutzerklärung</a>
                 verarbeitet.</p>
 
             <h2>7. Änderungen</h2>
@@ -317,30 +147,35 @@
             </ul>
 
             <h2>9. Kontakt und Support</h2>
-            <div class="contact-info">
-                <p><strong>Allgemeine Fragen:</strong> <a href="mailto:info@newton-dynamics.com"
-                        class="email-link">info@newton-dynamics.com</a></p>
-                <p><strong>Rechtliche Fragen:</strong> <a href="mailto:info@newton-dynamics.com"
-                        class="email-link">info@newton-dynamics.com</a></p>
-                <p><strong>Beschwerden:</strong> <a href="mailto:info@newton-dynamics.com"
-                        class="email-link">info@newton-dynamics.com</a></p>
+            <div class="card">
+                <p><strong>Allgemeine Fragen:</strong> <a href="mailto:info@newton-dynamics.com">info@newton-dynamics.com</a></p>
+                <p><strong>Rechtliche Fragen:</strong> <a href="mailto:info@newton-dynamics.com">info@newton-dynamics.com</a></p>
+                <p><strong>Beschwerden:</strong> <a href="mailto:info@newton-dynamics.com">info@newton-dynamics.com</a></p>
             </div>
 
-            <div class="info-box">
-                <strong>📱 Support in der App:</strong> Nutzen Sie auch die integrierte Support-Funktion in der Newton
-                Delivery App für schnelle Hilfe.
-            </div>
+            <aside class="callout" role="note">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+                <div class="callout__body">
+                    <p><strong>Support in der App:</strong> Nutzen Sie auch die integrierte Support-Funktion in der Newton
+                    Delivery App für schnelle Hilfe.</p>
+                </div>
+            </aside>
         </div>
 
-        <div class="footer">
-            <p>&copy; 2025 Newton Dynamics GmbH</p>
-            <p>
-                <a href="index.html">Zurück zur Übersicht</a> |
-                <a href="privacy-policy.html">Datenschutzerklärung</a> |
-                <a href="account-deletion.html">Konto löschen</a>
-            </p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <nav aria-label="Weitere Seiten">
+                <ul>
+                    <li><a href="index.html">Zurück zur Übersicht</a></li>
+                    <li><a href="privacy-policy.html">Datenschutzerklärung</a></li>
+                    <li><a href="account-deletion.html">Konto löschen</a></li>
+                </ul>
+            </nav>
+            <p>&copy; 2026 Newton Dynamics GmbH</p>
         </div>
-    </div>
+    </footer>
 </body>
 
 </html>
