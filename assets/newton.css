@@ -1,7 +1,7 @@
 /* ============================================================
    Newton Delivery – Rechtsseiten
-   Newton Design System „Green v2“ (Quelle: nd-customerinterface-app,
-   docs/design/green-v2 + packages/newton_design_system).
+   Newton Design System „Red Star“ (Quelle: nd-customerinterface-app,
+   docs/design/red-star + packages/newton_design_system). Markenrot #E52924.
    Bewusst ohne externe Ressourcen (keine Web-Fonts vom CDN, keine Skripte).
    ============================================================ */
 
@@ -9,43 +9,43 @@
     color-scheme: light dark;
 
     /* Brand-Rampe */
-    --green-50: #F2F8F4;
-    --green-100: #DDEBE2;
-    --green-300: #9CC7AE;
-    --green-500: #0A7A3C;
-    --green-700: #05572A;
-    --green-800: #0A3D20;
-    --green-900: #081C15;
+    --brand-50: #FEF4F3;
+    --brand-100: #FCE1DF;
+    --brand-300: #F3A6A2;
+    --brand-500: #E52924;
+    --brand-700: #B81F1B;
+    --brand-800: #7E1613;
+    --brand-900: #3D0C0A;
 
     /* Semantik – hell */
-    --accent: var(--green-700);
-    --accent-hover: var(--green-500);
-    --accent-light: var(--green-100);
+    --accent: var(--brand-500);
+    --accent-hover: var(--brand-700);
+    --accent-light: var(--brand-100);
     --on-accent: #FFFFFF;
-    --on-accent-light: var(--green-900);
-    --link: var(--green-700);
+    --on-accent-light: var(--brand-900);
+    --link: var(--brand-700);
 
     --bg: #FFFFFF;
     --bg-subtle: #FAFAFA;
     --surface-card: #FFFFFF;
     --surface-tile: #F5F5F5;
-    --fg-1: #11110D;
-    --fg-2: #4B5148;
+    --fg-1: #161313;
+    --fg-2: #4F4B4B;
     --fg-muted: #6B7280;
     --border-hairline: #E1E1E1;
     --divider: #EDEDED;
 
-    --info-bg: #DDEBE2;
-    --info-fg: #081C15;
-    --info-icon: #05572A;
+    --info-bg: #E1EFF9;
+    --info-fg: #0C5578;
+    --info-icon: #1D6FA8;
     --warning-bg: #FDF1DF;
     --warning-fg: #7A4A00;
     --warning-icon: #B26B00;
-    --error-bg: #FCEBE9;
-    --error-fg: #8E2A20;
-    --error-icon: #C0392B;
+    --error-bg: #FBE8EE;
+    --error-fg: #7F0E2E;
+    --error-icon: #A8123E;
 
-    --gradient-primary: linear-gradient(135deg, #081C15, #05572A);
+    --gradient-primary: linear-gradient(135deg, #B81F1B, #E52924);
 
     /* Elevation */
     --shadow-card: 0 2px 8px rgba(0, 0, 0, .08);
@@ -76,34 +76,34 @@
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --accent: #0A7A3C;
-        --accent-hover: #8FD9AE;
-        --accent-light: #12351F;
-        --on-accent-light: #8FD9AE;
-        --link: #8FD9AE;
+        --accent: #E52924;
+        --accent-hover: #FF9C96;
+        --accent-light: #3A1513;
+        --on-accent-light: #FF9C96;
+        --link: #FF9C96;
 
-        --bg: #050705;
-        --bg-subtle: #0A0C09;
-        --surface-card: #12140F;
-        --surface-tile: #1C201A;
-        --fg-1: #F3F5F2;
-        --fg-2: #C6CBC3;
-        --fg-muted: #868C82;
-        --border-hairline: #2B3027;
-        --divider: #22261E;
+        --bg: #080707;
+        --bg-subtle: #0D0B0B;
+        --surface-card: #141212;
+        --surface-tile: #201D1D;
+        --fg-1: #F5F2F2;
+        --fg-2: #CBC5C5;
+        --fg-muted: #8C8585;
+        --border-hairline: #302B2B;
+        --divider: #262222;
 
-        --info-bg: #12351F;
-        --info-fg: #D7EFE0;
-        --info-icon: #8FD9AE;
+        --info-bg: #12283A;
+        --info-fg: #D5E9F8;
+        --info-icon: #8FC7EF;
         --warning-bg: #3A2A12;
         --warning-fg: #F0C07A;
         --warning-icon: #E8A33D;
-        --error-bg: #3A1A17;
-        --error-fg: #F5A9A2;
-        --error-icon: #F0837A;
+        --error-bg: #3A121F;
+        --error-fg: #F5A3BA;
+        --error-icon: #F07A9C;
 
         --shadow-card: none;
-        --shadow-header: 0 1px 0 #22261E;
+        --shadow-header: 0 1px 0 #262222;
     }
 }
 
@@ -242,7 +242,7 @@ a:focus-visible {
 
 .brand img {
     width: auto;
-    height: 28px;
+    height: 20px;
 }
 
 .back-link {
@@ -554,7 +554,7 @@ h1 {
 
 .hero__mark img {
     width: auto;
-    height: 40px;
+    height: 30px;
 }
 
 .section-label {
